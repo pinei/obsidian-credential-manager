@@ -697,20 +697,20 @@
   margin-bottom: 8px;
 }
 
-.pwm-group-tag {
+.pwm-tag-list a.pwm-group-tag {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   margin: 0 8px 8px 0;
-  padding: 6px 8px !important;
-  border-radius: 5px !important;
+  padding: 6px 8px;
+  border-radius: 5px;
 }
 
-.pwm-tag-remove {
+.pwm-tag-list button.pwm-tag-remove {
   border: none;
   background: transparent;
-  background-color: transparent !important;
-  box-shadow: none !important;
+  background-color: transparent;
+  box-shadow: none;
   padding: 0;
   cursor: pointer;
   color: inherit;
@@ -725,13 +725,13 @@
     transform 140ms ease;
 
   &:hover {
-    background: color-mix(in srgb, currentColor 12%, transparent) !important;
+    background: color-mix(in srgb, currentColor 12%, transparent);
     transform: translateY(-1px);
   }
 
   &:focus-visible {
     outline: none;
-    box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 20%, transparent) !important;
+    box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 20%, transparent);
   }
 }
 
@@ -743,8 +743,9 @@
   padding: 8px 0;
 }
 
-body.pwm-column-resizing,
-body.pwm-column-resizing * {
-  cursor: col-resize !important;
-  user-select: none !important;
+// Repeated class raises specificity above element cursor rules (e.g. draggable rows) without the important flag.
+body.pwm-column-resizing.pwm-column-resizing,
+body.pwm-column-resizing.pwm-column-resizing * {
+  cursor: col-resize;
+  user-select: none;
 }
