@@ -31,7 +31,7 @@
 ### 手动安装（BRAT）
 
 1. 安装 [BRAT](https://github.com/TfTHacker/obsidian-brat) 插件。
-2. 在 BRAT 设置中添加：`https://github.com/yourusername/obsidian-credential-manager`。
+2. 在 BRAT 设置中添加：`https://github.com/pinei/obsidian-credential-manager`。
 3. 启用插件。
 
 ### 本地手动安装
@@ -51,12 +51,12 @@
 
 ## 📝 开发与贡献
 
-- 项目地址：[https://github.com/yourusername/obsidian-credential-manager](https://github.com/yourusername/obsidian-credential-manager)
+- 项目地址：[https://github.com/pinei/obsidian-credential-manager](https://github.com/pinei/obsidian-credential-manager)
 - 欢迎提交 Issue、PR 或建议。
 - 本地开发：
 
 ```bash
-git clone ...
+git clone https://github.com/pinei/obsidian-credential-manager.git
 npm install
 npm run dev
 ```

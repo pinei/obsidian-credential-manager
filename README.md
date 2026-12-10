@@ -31,7 +31,7 @@ It uses a JSON-based data structure and provides a three-column management inter
 ### Manual installation (BRAT)
 
 1. Install the [BRAT](https://github.com/TfTHacker/obsidian-brat) plugin.
-2. Add `https://github.com/yourusername/obsidian-credential-manager` in BRAT settings.
+2. Add `https://github.com/pinei/obsidian-credential-manager` in BRAT settings.
 3. Enable the plugin.
 
 ### Local manual installation
@@ -51,12 +51,12 @@ It uses a JSON-based data structure and provides a three-column management inter
 
 ## 📝 Development & Contribution
 
-- Repository: [https://github.com/yourusername/obsidian-credential-manager](https://github.com/yourusername/obsidian-credential-manager)
+- Repository: [https://github.com/pinei/obsidian-credential-manager](https://github.com/pinei/obsidian-credential-manager)
 - Issues, PRs, and suggestions are welcome.
 - Local development:
 
 ```bash
-git clone ...
+git clone https://github.com/pinei/obsidian-credential-manager.git
 npm install
 npm run dev
 ```
